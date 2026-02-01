@@ -1,21 +1,22 @@
 # Hi there! 👋
 
-I'm a student and an aspiring **future Web Developer**.
+I'm a student and an aspiring **DevOps & Security Engineer**.
 
 ## 💻 Skills
 - **Languages Known:** Python, C 
-- **Web:** HTML, CSS
+- **Scripting:** Bash/Shell
+- **Tools & Platforms:** Linux, Git, Basic Networking
 
 ## 🚀 About Me
 - I love to code and build things.
 - I'm passionate about learning new technologies and solving problems.
 
 ## 📈 Goals
-- Develop my skills in Advanced Web technologies and get placed in a reputed company.
+- Develop my skills in DevOps practices, Cloud Security, and Automation and get placed in a reputed company.
 - Work on exciting projects and collaborate with others in the tech community.
 
 ## 🚀 Current  Activity
-- Developing my skills in the advanced HTMl , CSS and JavaScript.
+- Developing my skills in System Administration, Scripting, and Security fundamentals.
 - Understanding and Exploring the Great **LINUX** (MINT)
 ---
 
