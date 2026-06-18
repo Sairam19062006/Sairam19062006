@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-I'm a student and an aspiring **DevOps & Security Engineer**.
+I'm an IT student and an aspiring **DevOps & Security Engineer**.
 
 ## 💻 Skills
 - **Languages Known:** Python, C 
